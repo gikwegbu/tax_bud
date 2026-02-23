@@ -19,6 +19,7 @@ subprojects {
     val project = this
     project.plugins.withId("com.android.library") {
         project.extensions.configure<com.android.build.gradle.LibraryExtension>("android") {
+            compileSdk = 34
             if (namespace == null) {
                 namespace = "com.example." + project.name.replace("-", "_")
             }
