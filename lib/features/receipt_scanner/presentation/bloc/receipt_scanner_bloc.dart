@@ -3,10 +3,10 @@ import 'package:injectable/injectable.dart';
 import 'package:google_mlkit_text_recognition/google_mlkit_text_recognition.dart';
 import 'package:image_picker/image_picker.dart';
 
-import 'receipt_scanner_event.dart';
-import 'receipt_scanner_state.dart';
-import '../../../expenses/data/models/expense_model.dart';
-import '../../../../core/utils/vat_calculator.dart';
+import 'package:taxbud/features/receipt_scanner/presentation/bloc/receipt_scanner_event.dart';
+import 'package:taxbud/features/receipt_scanner/presentation/bloc/receipt_scanner_state.dart';
+import 'package:taxbud/features/expenses/data/models/expense_model.dart';
+import 'package:taxbud/core/utils/vat_calculator.dart';
 
 @injectable
 class ReceiptScannerBloc

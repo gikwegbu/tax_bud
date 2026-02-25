@@ -2,9 +2,9 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:injectable/injectable.dart';
 import 'package:isar/isar.dart';
 
-import 'expense_event.dart';
-import 'expense_state.dart';
-import '../../data/models/expense_model.dart';
+import 'package:taxbud/features/expenses/presentation/bloc/expense_event.dart';
+import 'package:taxbud/features/expenses/presentation/bloc/expense_state.dart';
+import 'package:taxbud/features/expenses/data/models/expense_model.dart';
 
 @injectable
 class ExpenseBloc extends Bloc<ExpenseEvent, ExpenseState> {

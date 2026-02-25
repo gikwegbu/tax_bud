@@ -3,10 +3,10 @@ import 'package:camera/camera.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 
-import '../../../../core/theme/app_theme.dart';
-import '../bloc/receipt_scanner_bloc.dart';
-import '../bloc/receipt_scanner_event.dart';
-import '../bloc/receipt_scanner_state.dart';
+import 'package:taxbud/core/theme/app_theme.dart';
+import 'package:taxbud/features/receipt_scanner/presentation/bloc/receipt_scanner_bloc.dart';
+import 'package:taxbud/features/receipt_scanner/presentation/bloc/receipt_scanner_event.dart';
+import 'package:taxbud/features/receipt_scanner/presentation/bloc/receipt_scanner_state.dart';
 
 class ReceiptScannerScreen extends StatefulWidget {
   const ReceiptScannerScreen({super.key});

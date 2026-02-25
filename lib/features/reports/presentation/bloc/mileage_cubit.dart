@@ -3,8 +3,8 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:injectable/injectable.dart';
 import 'package:isar/isar.dart';
 
-import '../../data/models/mileage_log_model.dart';
-import '../../../expenses/data/models/expense_model.dart';
+import 'package:taxbud/features/reports/data/models/mileage_log_model.dart';
+import 'package:taxbud/features/expenses/data/models/expense_model.dart';
 
 abstract class MileageState extends Equatable {
   const MileageState();

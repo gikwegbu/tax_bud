@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:isar/isar.dart';
 import 'package:get_it/get_it.dart';
 
-import '../../../../core/theme/app_theme.dart';
-import '../../data/models/category_model.dart';
+import 'package:taxbud/core/theme/app_theme.dart';
+import 'package:taxbud/features/categories/data/models/category_model.dart';
 
 class CategoriesScreen extends StatefulWidget {
   const CategoriesScreen({super.key});
@@ -33,14 +33,14 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
 
   Future<void> _showAddCategoryDialog() async {
     final nameController = TextEditingController();
-    final _formKey = GlobalKey<FormState>();
+    final formKey = GlobalKey<FormState>();
 
     await showDialog(
       context: context,
       builder: (context) => AlertDialog(
         title: const Text('Add Custom Category'),
         content: Form(
-          key: _formKey,
+          key: formKey,
           child: TextFormField(
             controller: nameController,
             decoration: const InputDecoration(labelText: 'Category Name'),
@@ -54,7 +54,7 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
           ),
           ElevatedButton(
             onPressed: () async {
-              if (_formKey.currentState!.validate()) {
+              if (formKey.currentState!.validate()) {
                 final cat = CategoryModel()
                   ..name = nameController.text
                   ..icon = 'custom'

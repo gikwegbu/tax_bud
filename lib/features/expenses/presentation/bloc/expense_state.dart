@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import '../../data/models/expense_model.dart';
+import 'package:taxbud/features/expenses/data/models/expense_model.dart';
 
 abstract class ExpenseState extends Equatable {
   const ExpenseState();

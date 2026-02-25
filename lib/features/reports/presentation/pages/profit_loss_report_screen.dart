@@ -3,9 +3,9 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:fl_chart/fl_chart.dart';
 import 'package:intl/intl.dart';
 
-import '../../../../core/theme/app_theme.dart';
-import '../../../../core/utils/currency_formatter.dart';
-import '../bloc/reports_bloc.dart';
+import 'package:taxbud/core/theme/app_theme.dart';
+import 'package:taxbud/core/utils/currency_formatter.dart';
+import 'package:taxbud/features/reports/presentation/bloc/reports_bloc.dart';
 
 class ProfitLossReportScreen extends StatefulWidget {
   const ProfitLossReportScreen({super.key});
@@ -231,9 +231,9 @@ class _ProfitLossReportScreenState extends State<ProfitLossReportScreen> {
                 },
               ),
             ),
-            leftTitles: AxisTitles(sideTitles: SideTitles(showTitles: false)),
-            topTitles: AxisTitles(sideTitles: SideTitles(showTitles: false)),
-            rightTitles: AxisTitles(sideTitles: SideTitles(showTitles: false)),
+            leftTitles: const AxisTitles(sideTitles: SideTitles(showTitles: false)),
+            topTitles: const AxisTitles(sideTitles: SideTitles(showTitles: false)),
+            rightTitles: const AxisTitles(sideTitles: SideTitles(showTitles: false)),
           ),
           borderData: FlBorderData(show: false),
           barGroups: [

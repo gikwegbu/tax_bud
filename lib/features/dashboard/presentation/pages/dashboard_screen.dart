@@ -2,9 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 
-import '../../../../core/theme/app_theme.dart';
-import '../bloc/dashboard_cubit.dart';
-import '../../../../core/utils/currency_formatter.dart';
+import 'package:taxbud/core/theme/app_theme.dart';
+import 'package:taxbud/features/dashboard/presentation/bloc/dashboard_cubit.dart';
+import 'package:taxbud/core/utils/currency_formatter.dart';
 
 class DashboardScreen extends StatefulWidget {
   const DashboardScreen({super.key});

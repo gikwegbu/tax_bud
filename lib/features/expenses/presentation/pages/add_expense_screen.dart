@@ -3,12 +3,12 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 
-import '../../../../core/theme/app_theme.dart';
-import '../../data/models/expense_model.dart';
-import '../bloc/expense_bloc.dart';
-import '../bloc/expense_event.dart';
-import '../../../../core/utils/vat_calculator.dart';
-import '../../../../core/constants/tax_constants.dart';
+import 'package:taxbud/core/theme/app_theme.dart';
+import 'package:taxbud/features/expenses/data/models/expense_model.dart';
+import 'package:taxbud/features/expenses/presentation/bloc/expense_bloc.dart';
+import 'package:taxbud/features/expenses/presentation/bloc/expense_event.dart';
+import 'package:taxbud/core/utils/vat_calculator.dart';
+import 'package:taxbud/core/constants/tax_constants.dart';
 
 class AddExpenseScreen extends StatefulWidget {
   final ExpenseModel? preFilledExpense;
@@ -189,7 +189,7 @@ class _AddExpenseScreenState extends State<AddExpenseScreen> {
             const SizedBox(height: 24),
 
             DropdownButtonFormField<String>(
-              value: _selectedCategory,
+              initialValue: _selectedCategory,
               decoration: const InputDecoration(
                 labelText: 'Category',
                 prefixIcon: Icon(Icons.category),
@@ -252,7 +252,7 @@ class _AddExpenseScreenState extends State<AddExpenseScreen> {
               title: const Text('Business Expense'),
               subtitle: const Text('Turn off if personal'),
               value: _isBusiness,
-              activeColor: AppTheme.primary,
+              activeThumbColor: AppTheme.primary,
               onChanged: (val) => setState(() => _isBusiness = val),
               contentPadding: EdgeInsets.zero,
             ),

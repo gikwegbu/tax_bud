@@ -3,25 +3,25 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:isar/isar.dart';
 import 'package:path_provider/path_provider.dart';
 
-import 'core/router/app_router.dart';
-import 'features/dashboard/presentation/bloc/dashboard_cubit.dart';
-import 'features/expenses/presentation/bloc/expense_bloc.dart';
-import 'features/income/presentation/bloc/income_bloc.dart';
-import 'features/reports/presentation/bloc/reports_bloc.dart';
-import 'features/reports/presentation/bloc/mileage_cubit.dart';
-import 'features/receipt_scanner/presentation/bloc/receipt_scanner_bloc.dart';
-import 'features/vat_returns/presentation/bloc/vat_return_bloc.dart';
+import 'package:taxbud/core/router/app_router.dart';
+import 'package:taxbud/features/dashboard/presentation/bloc/dashboard_cubit.dart';
+import 'package:taxbud/features/expenses/presentation/bloc/expense_bloc.dart';
+import 'package:taxbud/features/income/presentation/bloc/income_bloc.dart';
+import 'package:taxbud/features/reports/presentation/bloc/reports_bloc.dart';
+import 'package:taxbud/features/reports/presentation/bloc/mileage_cubit.dart';
+import 'package:taxbud/features/receipt_scanner/presentation/bloc/receipt_scanner_bloc.dart';
+import 'package:taxbud/features/vat_returns/presentation/bloc/vat_return_bloc.dart';
 
-import 'core/theme/app_theme.dart';
-import 'injection_container.dart';
+import 'package:taxbud/core/theme/app_theme.dart';
+import 'package:taxbud/injection_container.dart';
 
-import 'features/settings/data/models/business_profile_model.dart';
-import 'features/expenses/data/models/expense_model.dart';
-import 'features/income/data/models/income_model.dart';
-import 'features/categories/data/models/category_model.dart';
-import 'features/expenses/data/models/supplier_model.dart';
-import 'features/reports/data/models/mileage_log_model.dart';
-import 'features/vat_returns/data/models/vat_return_model.dart';
+import 'package:taxbud/features/settings/data/models/business_profile_model.dart';
+import 'package:taxbud/features/expenses/data/models/expense_model.dart';
+import 'package:taxbud/features/income/data/models/income_model.dart';
+import 'package:taxbud/features/categories/data/models/category_model.dart';
+import 'package:taxbud/features/expenses/data/models/supplier_model.dart';
+import 'package:taxbud/features/reports/data/models/mileage_log_model.dart';
+import 'package:taxbud/features/vat_returns/data/models/vat_return_model.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();

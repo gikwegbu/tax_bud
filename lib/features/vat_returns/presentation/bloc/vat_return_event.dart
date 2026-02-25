@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import '../../data/models/vat_return_model.dart';
+import 'package:taxbud/features/vat_returns/data/models/vat_return_model.dart';
 
 abstract class VATReturnEvent extends Equatable {
   const VATReturnEvent();

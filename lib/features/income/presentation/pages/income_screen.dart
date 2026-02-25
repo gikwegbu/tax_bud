@@ -3,11 +3,11 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 
-import '../../../../core/theme/app_theme.dart';
-import '../../../../core/utils/currency_formatter.dart';
-import '../bloc/income_bloc.dart';
-import '../bloc/income_event.dart';
-import '../bloc/income_state.dart';
+import 'package:taxbud/core/theme/app_theme.dart';
+import 'package:taxbud/core/utils/currency_formatter.dart';
+import 'package:taxbud/features/income/presentation/bloc/income_bloc.dart';
+import 'package:taxbud/features/income/presentation/bloc/income_event.dart';
+import 'package:taxbud/features/income/presentation/bloc/income_state.dart';
 
 class IncomeScreen extends StatefulWidget {
   const IncomeScreen({super.key});

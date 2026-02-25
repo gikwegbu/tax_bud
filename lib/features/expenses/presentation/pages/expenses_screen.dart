@@ -3,11 +3,11 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 
-import '../../../../core/theme/app_theme.dart';
-import '../../../../core/utils/currency_formatter.dart';
-import '../bloc/expense_bloc.dart';
-import '../bloc/expense_event.dart';
-import '../bloc/expense_state.dart';
+import 'package:taxbud/core/theme/app_theme.dart';
+import 'package:taxbud/core/utils/currency_formatter.dart';
+import 'package:taxbud/features/expenses/presentation/bloc/expense_bloc.dart';
+import 'package:taxbud/features/expenses/presentation/bloc/expense_event.dart';
+import 'package:taxbud/features/expenses/presentation/bloc/expense_state.dart';
 
 class ExpensesScreen extends StatefulWidget {
   const ExpensesScreen({super.key});

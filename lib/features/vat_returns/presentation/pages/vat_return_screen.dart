@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../../../core/theme/app_theme.dart';
-import '../../../../core/utils/currency_formatter.dart';
-import '../../../../core/utils/hmrc_tax_year.dart';
-import '../bloc/vat_return_bloc.dart';
-import '../bloc/vat_return_event.dart';
-import '../bloc/vat_return_state.dart';
+import 'package:taxbud/core/theme/app_theme.dart';
+import 'package:taxbud/core/utils/currency_formatter.dart';
+import 'package:taxbud/core/utils/hmrc_tax_year.dart';
+import 'package:taxbud/features/vat_returns/presentation/bloc/vat_return_bloc.dart';
+import 'package:taxbud/features/vat_returns/presentation/bloc/vat_return_event.dart';
+import 'package:taxbud/features/vat_returns/presentation/bloc/vat_return_state.dart';
 
 class VATReturnScreen extends StatefulWidget {
   const VATReturnScreen({super.key});

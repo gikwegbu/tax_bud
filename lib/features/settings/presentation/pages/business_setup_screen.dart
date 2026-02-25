@@ -3,9 +3,9 @@ import 'package:go_router/go_router.dart';
 import 'package:get_it/get_it.dart';
 import 'package:isar/isar.dart';
 
-import '../../../../core/theme/app_theme.dart';
-import '../../data/models/business_profile_model.dart';
-import '../../../../core/utils/hmrc_tax_year.dart';
+import 'package:taxbud/core/theme/app_theme.dart';
+import 'package:taxbud/features/settings/data/models/business_profile_model.dart';
+import 'package:taxbud/core/utils/hmrc_tax_year.dart';
 
 class BusinessSetupScreen extends StatefulWidget {
   const BusinessSetupScreen({super.key});
@@ -25,7 +25,7 @@ class _BusinessSetupScreenState extends State<BusinessSetupScreen> {
   String _businessType = 'Sole Trader';
   bool _isVatRegistered = false;
   String _vatScheme = 'Standard';
-  DateTime _taxYearStart = HmrcTaxYear.getTaxYearStart(DateTime.now());
+  final DateTime _taxYearStart = HmrcTaxYear.getTaxYearStart(DateTime.now());
 
   Future<void> _saveProfile() async {
     if (_formKey.currentState!.validate()) {
@@ -73,7 +73,7 @@ class _BusinessSetupScreenState extends State<BusinessSetupScreen> {
             ),
             const SizedBox(height: 16),
             DropdownButtonFormField<String>(
-              value: _businessType,
+              initialValue: _businessType,
               decoration: const InputDecoration(
                 labelText: 'Business Type',
                 prefixIcon: Icon(Icons.category),
@@ -116,7 +116,7 @@ class _BusinessSetupScreenState extends State<BusinessSetupScreen> {
                       'Toggle if you are registered for UK VAT',
                     ),
                     value: _isVatRegistered,
-                    activeColor: AppTheme.primary,
+                    activeThumbColor: AppTheme.primary,
                     onChanged: (val) {
                       setState(() {
                         _isVatRegistered = val;
@@ -137,7 +137,7 @@ class _BusinessSetupScreenState extends State<BusinessSetupScreen> {
                     ),
                     const SizedBox(height: 16),
                     DropdownButtonFormField<String>(
-                      value: _vatScheme,
+                      initialValue: _vatScheme,
                       decoration: const InputDecoration(
                         labelText: 'VAT Scheme',
                       ),

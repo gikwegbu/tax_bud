@@ -5,7 +5,7 @@ import 'package:pdf/widgets.dart' as pw;
 import 'package:path_provider/path_provider.dart';
 import 'package:open_filex/open_filex.dart';
 
-import '../../features/vat_returns/data/models/vat_return_model.dart';
+import 'package:taxbud/features/vat_returns/data/models/vat_return_model.dart';
 
 class PdfGenerator {
   static Future<void> generateVatReturnPdf(VATReturnModel returnData) async {

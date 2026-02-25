@@ -47,5 +47,11 @@
 		<true/>
 		<key>UIStatusBarHidden</key>
 		<false/>
+		<key>NSCameraUsageDescription</key>
+		<string>Taxbud needs access to your camera to scan receipts and capture expense documentation.</string>
+		<key>NSPhotoLibraryUsageDescription</key>
+		<string>Taxbud needs access to your photo library to allow you to upload images of receipts and invoices.</string>
+		<key>NSMicrophoneUsageDescription</key>
+		<string>Taxbud needs access to your microphone when capturing video documentation of expenses.</string>
 	</dict>
 </plist>

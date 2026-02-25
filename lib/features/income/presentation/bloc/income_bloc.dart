@@ -2,9 +2,9 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:injectable/injectable.dart';
 import 'package:isar/isar.dart';
 
-import 'income_event.dart';
-import 'income_state.dart';
-import '../../data/models/income_model.dart';
+import 'package:taxbud/features/income/presentation/bloc/income_event.dart';
+import 'package:taxbud/features/income/presentation/bloc/income_state.dart';
+import 'package:taxbud/features/income/data/models/income_model.dart';
 
 @injectable
 class IncomeBloc extends Bloc<IncomeEvent, IncomeState> {

@@ -5,8 +5,8 @@ import 'package:go_router/go_router.dart';
 import 'package:isar/isar.dart';
 import 'package:get_it/get_it.dart';
 
-import '../../../../core/theme/app_theme.dart';
-import '../../data/models/business_profile_model.dart';
+import 'package:taxbud/core/theme/app_theme.dart';
+import 'package:taxbud/features/settings/data/models/business_profile_model.dart';
 
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
@@ -76,8 +76,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
   @override
   Widget build(BuildContext context) {
-    if (_isLoading)
+    if (_isLoading) {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
+    }
 
     return Scaffold(
       backgroundColor: AppTheme.background,
@@ -160,7 +161,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
           trailing: Switch(
             value: _biometricEnabled,
             onChanged: _toggleBiometrics,
-            activeColor: AppTheme.primary,
+            activeThumbColor: AppTheme.primary,
           ),
         ),
         const Divider(),

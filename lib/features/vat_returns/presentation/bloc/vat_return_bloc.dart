@@ -3,11 +3,11 @@ import 'package:injectable/injectable.dart';
 import 'package:isar/isar.dart';
 import 'package:path_provider/path_provider.dart';
 
-import 'vat_return_event.dart';
-import 'vat_return_state.dart';
-import '../../data/models/vat_return_model.dart';
-import '../../../expenses/data/models/expense_model.dart';
-import '../../../income/data/models/income_model.dart';
+import 'package:taxbud/features/vat_returns/presentation/bloc/vat_return_event.dart';
+import 'package:taxbud/features/vat_returns/presentation/bloc/vat_return_state.dart';
+import 'package:taxbud/features/vat_returns/data/models/vat_return_model.dart';
+import 'package:taxbud/features/expenses/data/models/expense_model.dart';
+import 'package:taxbud/features/income/data/models/income_model.dart';
 
 @injectable
 class VATReturnBloc extends Bloc<VATReturnEvent, VATReturnState> {

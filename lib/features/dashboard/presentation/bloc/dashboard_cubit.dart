@@ -2,7 +2,7 @@ import 'package:equatable/equatable.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:injectable/injectable.dart';
 import 'package:isar/isar.dart';
-import '../../../../core/utils/hmrc_tax_year.dart';
+import 'package:taxbud/core/utils/hmrc_tax_year.dart';
 
 part 'dashboard_state.dart';
 

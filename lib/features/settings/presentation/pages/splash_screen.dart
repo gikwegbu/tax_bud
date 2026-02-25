@@ -4,8 +4,8 @@ import 'package:go_router/go_router.dart';
 import 'package:isar/isar.dart';
 import 'package:get_it/get_it.dart';
 
-import '../../../../core/theme/app_theme.dart';
-import '../../data/models/business_profile_model.dart';
+import 'package:taxbud/core/theme/app_theme.dart';
+import 'package:taxbud/features/settings/data/models/business_profile_model.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
